@@ -69,6 +69,12 @@ resource "aws_instance" "moodle" {
   key_name               = aws_key_pair.moodle.key_name
   iam_instance_profile   = data.aws_iam_instance_profile.lab_role.name
 
+  # Aumenta o volume raiz para 20GB — necessário para o build da imagem Moodle
+  root_block_device {
+    volume_size = 20
+    volume_type = "gp3"
+  }
+
   # Renderiza o user_data.sh injetando as variáveis de conexão ao RDS
   user_data = templatefile("${path.module}/user_data.sh", {
     db_host     = var.rds_endpoint

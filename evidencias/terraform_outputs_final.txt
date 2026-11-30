@@ -1,0 +1,6 @@
+ec2_instance_id = "i-0f4558c94544cf62f"
+ec2_public_dns = "ec2-3-210-205-216.compute-1.amazonaws.com"
+moodle_url = "http://ec2-3-210-205-216.compute-1.amazonaws.com"
+rds_endpoint = "moodle-challenge-db.cdw6ssu44b12.us-east-1.rds.amazonaws.com:5432"
+rds_port = 5432
+vpc_id = "vpc-044dd42413c13f43b"

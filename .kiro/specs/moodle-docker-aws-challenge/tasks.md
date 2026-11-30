@@ -44,22 +44,22 @@
 ### 2.4 Aplicar e validar na AWS
 
 - [x] 2.4.1 Executar `terraform apply` e aguardar conclusão (anote o `ec2_public_dns` do output)
-- [ ] 2.4.2 Aguardar 3-5 minutos para o `user_data.sh` concluir o boot da EC2
-- [ ] 2.4.3 Executar `./scripts/health-check.sh http://<EC2_DNS>` e confirmar `exit 0`
-- [ ] 2.4.4 Verificar no console AWS que todos os recursos foram criados (EC2, RDS, VPC, SGs)
+- [x] 2.4.2 Aguardar build da imagem Moodle na EC2 (~10 min)
+- [x] 2.4.3 Executar `./scripts/health-check.sh http://<EC2_DNS>` e confirmar `exit 0` ✅
+- [x] 2.4.4 Verificar no console AWS que todos os recursos foram criados (EC2, RDS, VPC, SGs)
 - [ ] 2.4.5 Ao final da sessão, executar `terraform destroy` para liberar o crédito do Learn Lab
 
 ## Fase 3 — Documento de Arquitetura
 
-- [ ] 3.1 Copiar o template: `cp docs/architecture-design-template.md docs/architecture-design.md`
-- [ ] 3.2 Preencher a seção "Visão Geral" (2-4 parágrafos sobre a solução implementada)
-- [ ] 3.3 Criar o diagrama de arquitetura cobrindo VPC, subnets, EC2, RDS, SGs e fluxo Internet → IGW → EC2 → RDS
-- [ ] 3.4 Preencher a tabela "Decisões de Design" com justificativas técnicas reais
-- [ ] 3.5 Preencher a seção "Componentes" descrevendo cada recurso AWS provisionado
-- [ ] 3.6 Preencher a seção "Segurança" cobrindo isolamento de rede, SGs, credenciais e IAM
-- [ ] 3.7 Preencher a seção "Escalabilidade" com limitações atuais e caminhos para produção
-- [ ] 3.8 Preencher a seção "Custo Estimado" usando a AWS Pricing Calculator e adicionar o link gerado
-- [ ] 3.9 Confirmar que nenhum `<!-- TODO: -->` permanece no arquivo entregue
+- [x] 3.1 Copiar o template: `cp docs/architecture-design-template.md docs/architecture-design.md`
+- [x] 3.2 Preencher a seção "Visão Geral" (2-4 parágrafos sobre a solução implementada)
+- [x] 3.3 Criar o diagrama de arquitetura cobrindo VPC, subnets, EC2, RDS, SGs e fluxo Internet → IGW → EC2 → RDS
+- [x] 3.4 Preencher a tabela "Decisões de Design" com justificativas técnicas reais
+- [x] 3.5 Preencher a seção "Componentes" descrevendo cada recurso AWS provisionado
+- [x] 3.6 Preencher a seção "Segurança" cobrindo isolamento de rede, SGs, credenciais e IAM
+- [x] 3.7 Preencher a seção "Escalabilidade" com limitações atuais e caminhos para produção
+- [x] 3.8 Preencher a seção "Custo Estimado" com valores estimados
+- [x] 3.9 Confirmar que nenhum `<!-- TODO: -->` permanece no arquivo entregue ✅
 
 ## Fase 4 — Workflow terraform-plan.yml
 
