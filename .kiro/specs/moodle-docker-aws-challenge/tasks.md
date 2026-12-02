@@ -63,20 +63,20 @@
 
 ## Fase 4 — Workflow terraform-plan.yml
 
-- [ ] 4.1 Implementar o trigger `workflow_dispatch` no `.github/workflows/terraform-plan.yml`
-- [ ] 4.2 Implementar o Step 1: checkout do repositório (`actions/checkout@v4`)
-- [ ] 4.3 Implementar o Step 2: configurar credenciais AWS (`aws-actions/configure-aws-credentials@v4`) com os três secrets
-- [ ] 4.4 Implementar o Step 3: instalar Terraform (`hashicorp/setup-terraform@v3`)
-- [ ] 4.5 Implementar o Step 4: `terraform init`
-- [ ] 4.6 Implementar o Step 5: `terraform plan -out=tfplan`
-- [ ] 4.7 Configurar os secrets `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY` e `AWS_SESSION_TOKEN` em Settings → Secrets → Actions do repositório no GitHub
-- [ ] 4.8 Disparar o workflow via `workflow_dispatch` e confirmar execução com sucesso
+- [x] 4.1 Implementar o trigger `workflow_dispatch` no `.github/workflows/terraform-plan.yml`
+- [x] 4.2 Implementar o Step 1: checkout do repositório (`actions/checkout@v4`)
+- [x] 4.3 Implementar o Step 2: configurar credenciais AWS (`aws-actions/configure-aws-credentials@v4`) com os três secrets
+- [x] 4.4 Implementar o Step 3: instalar Terraform (`hashicorp/setup-terraform@v3`)
+- [x] 4.5 Implementar o Step 4: `terraform init`
+- [x] 4.6 Implementar o Step 5: `terraform plan -out=tfplan`
+- [x] 4.7 Configurar os secrets `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `AWS_SESSION_TOKEN`, `EC2_PUBLIC_KEY`, `DB_USERNAME` e `DB_PASSWORD` no GitHub
+- [x] 4.8 Disparar o workflow via `workflow_dispatch` e confirmar execução com sucesso ✅
 
 ## Fase 5 — Validação Final
 
-- [ ] 5.1 Executar `pytest tests/ -v` e confirmar todos os testes passando
-- [ ] 5.2 Confirmar que `docs/architecture-design.md` existe e está sem `<!-- TODO: -->`
-- [ ] 5.3 Confirmar que `git ls-files` não retorna nenhum `.pem`, `.key`, `.env` real, `tfstate` ou `terraform.tfvars`
-- [ ] 5.4 Confirmar que todos os workflows do GitHub Actions têm histórico de execuções bem-sucedidas na aba Actions
-- [ ] 5.5 Executar `./scripts/health-check.sh http://<EC2_DNS>` e confirmar `exit 0`
-- [ ] 5.6 Revisar o checklist de segurança em `docs/security-practices.md` (seção 9)
+- [x] 5.1 Executar `pytest tests/ -v` e confirmar todos os testes passando ✅ 64/64
+- [x] 5.2 Confirmar que `docs/architecture-design.md` existe e está sem `<!-- TODO: -->` ✅
+- [x] 5.3 Confirmar que `git ls-files` não retorna nenhum `.pem`, `.key`, `.env` real, `tfstate` ou `terraform.tfvars` ✅
+- [x] 5.4 Confirmar que todos os workflows do GitHub Actions têm histórico de execuções bem-sucedidas na aba Actions ✅
+- [x] 5.5 Executar `./scripts/health-check.sh http://<EC2_DNS>` e confirmar `exit 0` ✅
+- [x] 5.6 Revisar o checklist de segurança em `docs/security-practices.md` (seção 9) ✅
